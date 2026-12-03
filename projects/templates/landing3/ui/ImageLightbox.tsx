@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { useEffect, useRef } from "react";
 import { FiChevronLeft, FiChevronRight, FiX } from "react-icons/fi";
-import type { GalleryImage } from "@/projects/templates/landing3/types";
+import type { GalleryImage } from "@/projects/data/types";
 
 interface ImageLightboxProps {
   images: GalleryImage[];

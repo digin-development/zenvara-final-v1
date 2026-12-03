@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { FiMapPin } from "react-icons/fi";
 import { EnquiryButton } from "@/projects/templates/landing3/ui/EnquiryButton";
-import type { ProjectData } from "@/projects/templates/landing3/types";
+import type { ProjectData } from "@/projects/data/types";
 
 export function Hero3({ project }: { project: ProjectData }) {
   const { heroImage, developer, location, status, tagline, configurations, projectArea } = project;

@@ -1,6 +1,6 @@
 import { SectionHeading } from "@/projects/templates/landing3/ui/SectionHeading";
 import { VideoPlayer } from "@/projects/templates/landing3/ui/VideoPlayer";
-import type { ProjectData } from "@/projects/templates/landing3/types";
+import type { ProjectData } from "@/projects/data/types";
 
 export function VideoSection({ project }: { project: ProjectData }) {
   // No videos, no section.

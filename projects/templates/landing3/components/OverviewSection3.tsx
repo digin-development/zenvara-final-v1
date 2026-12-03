@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { SectionHeading } from "@/projects/templates/landing3/ui/SectionHeading";
-import type { ProjectData } from "@/projects/templates/landing3/types";
+import type { ProjectData } from "@/projects/data/types";
 
 export function OverviewSection3({ project }: { project: ProjectData }) {
   const { description, highlights, specifications, overviewImage, developer } =

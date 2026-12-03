@@ -2,7 +2,7 @@ import {
   FiArrowUpRight, FiAward, FiCalendar, FiCreditCard, FiHome,
   FiLayers, FiMapPin, FiMaximize, FiShield, FiStar, FiSun,
 } from "react-icons/fi";
-import type { ProjectData } from "@/projects/templates/landing3/types";
+import type { ProjectData } from "@/projects/data/types";
 
 // Icons are matched to stats / badges by position.
 const statIcons = [FiLayers, FiArrowUpRight, FiHome, FiSun, FiMaximize, FiCalendar];

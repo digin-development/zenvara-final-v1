@@ -4,7 +4,7 @@ import { useState } from "react";
 import { FiMapPin } from "react-icons/fi";
 import { SectionHeading } from "@/projects/templates/landing3/ui/SectionHeading";
 import { LazyMap } from "@/projects/templates/landing3/ui/LazyMap";
-import type { ProjectData } from "@/projects/templates/landing3/types";
+import type { ProjectData } from "@/projects/data/types";
 
 const ALL = "All";
 
@@ -12,7 +12,6 @@ export function LocationSection3({ project }: { project: ProjectData }) {
   const { location, nearby } = project;
   const [activeTab, setActiveTab] = useState(ALL);
 
-  // Tabs come from the data, so a new category shows up automatically
   const tabs = [ALL, ...Array.from(new Set(nearby.map((n) => n.category)))];
   const places = nearby.filter(
     (n) => activeTab === ALL || n.category === activeTab,
@@ -27,10 +26,10 @@ export function LocationSection3({ project }: { project: ProjectData }) {
         title={`Location in ${location.locality}, ${location.city}`}
       />
 
-      <div className="grid gap-8 md:grid-cols-2 lg:gap-12">
-        {/* LEFT: address + filter tabs + nearby places */}
-        <div>
-          <address className="flex items-start gap-4 rounded-2xl bg-ivory p-5 not-italic leading-relaxed">
+      <div className="grid gap-8 md:grid-cols-2 md:items-start lg:gap-12">
+        {/* LEFT */}
+        <div className="flex flex-col md:h-[560px]">
+          <address className="flex shrink-0 items-start gap-4 rounded-2xl bg-ivory p-5 not-italic leading-relaxed">
             <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white text-gold">
               <FiMapPin aria-hidden />
             </span>
@@ -46,7 +45,7 @@ export function LocationSection3({ project }: { project: ProjectData }) {
           <div
             role="tablist"
             aria-label="Nearby places"
-            className="mt-6 flex flex-wrap gap-2"
+            className="mt-6 flex shrink-0 flex-wrap gap-2"
           >
             {tabs.map((tab) => (
               <button
@@ -66,11 +65,11 @@ export function LocationSection3({ project }: { project: ProjectData }) {
             ))}
           </div>
 
-          {/* key={activeTab} restarts the fade-in each time the tab changes */}
+          {/* List: bachi hui height leti hai, zyada ho to scroll */}
           <ul
             key={activeTab}
             role="tabpanel"
-            className="mt-5 animate-[fadeIn_0.4s_ease-out] space-y-3"
+            className="mt-5 max-h-[420px] min-h-0 flex-1 animate-[fadeIn_0.4s_ease-out] space-y-3 overflow-y-auto pr-1 md:max-h-none"
           >
             {places.map((n) => (
               <li
@@ -100,8 +99,8 @@ export function LocationSection3({ project }: { project: ProjectData }) {
           </ul>
         </div>
 
-        {/* RIGHT: map */}
-        <div className="overflow-hidden rounded-3xl border border-beige shadow-[0_25px_60px_-35px_rgba(16,20,61,0.5)]">
+        {/* RIGHT: map (fixed height) */}
+        <div className="h-[380px] overflow-hidden rounded-3xl border border-beige shadow-[0_25px_60px_-35px_rgba(16,20,61,0.5)] md:sticky md:top-24 md:h-[560px]">
           <LazyMap
             src={location.mapEmbedUrl}
             title={`Map showing ${project.name}`}

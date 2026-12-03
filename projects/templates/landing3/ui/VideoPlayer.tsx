@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { useState } from "react";
 import { FiPlay } from "react-icons/fi";
-import type { ProjectVideo } from "@/projects/templates/landing3/types";
+import type { ProjectVideo } from "@/projects/data/types";
 
 /** Shows the poster first; the video or iframe loads only after the click. */
 export function VideoPlayer({ video }: { video: ProjectVideo }) {

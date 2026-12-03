@@ -1,7 +1,7 @@
 import { SectionHeading } from "@/projects/templates/landing3/ui/SectionHeading";
 import { EnquiryForm } from "@/projects/templates/landing3/ui/EnquiryForm";
 import { EnquiryButton } from "@/projects/templates/landing3/ui/EnquiryButton";
-import type { ProjectData } from "@/projects/templates/landing3/types";
+import type { ProjectData } from "@/projects/data/types";
 
 export function ContactSection({ project }: { project: ProjectData }) {
   const { contact, configurations } = project;

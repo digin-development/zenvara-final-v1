@@ -1,12 +1,12 @@
+import type { ProjectData } from "@/projects/data/types";
 import type { ProjectDefinition } from "@/projects/types";
-import rawProjects from "@/projects/data/projects.json";
+import { projects } from "@/projects/data/projects";
 import Landing3Page from "./Landing3Page";
-import type { ProjectData } from "./types";
 
-// projects/data/projects.json is the "database" for now. To add a project, add one more
-// object to that file (same shape as the first one). The slug becomes the URL: /<slug>
+// projects/data/projects.ts is the "database" for now. To add a project, add one more
+// object to that array (same shape as the first one, fields are in projects/data/types.ts).
+// The slug becomes the URL: /<slug>
 // Later this can be replaced by an API or CMS call, nothing else needs to change.
-const projects = rawProjects as unknown as ProjectData[];
 
 // Header menu. Each id matches a <section id="..."> inside the landing 3 components.
 const sections = [

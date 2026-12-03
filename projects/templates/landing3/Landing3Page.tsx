@@ -12,9 +12,9 @@ import { ProjectLegal } from "./components/ProjectLegal";
 import { VideoSection } from "./components/VideoSection";
 import { EnquiryPopup } from "./ui/EnquiryPopup";
 import { SimilarProjects } from "./ui/SimilarProjects";
-import type { ProjectData } from "./types";
+import type { ProjectData } from "@/projects/data/types";
 
-// Landing 3 layout. The layout is fixed, only `project` (from projects/data/projects.json) changes.
+// Landing 3 layout. The layout is fixed, only `project` (from projects/data/projects.ts) changes.
 // Header and footer come from the project layout (app/(project)/[projectName]/layout.tsx).
 export default function Landing3Page({ project }: { project: ProjectData }) {
   return (
@@ -29,7 +29,7 @@ export default function Landing3Page({ project }: { project: ProjectData }) {
       <LocationSection3 project={project} />
       <ContactSection project={project} />
       <FaqSection project={project} />
-      <SimilarProjects projects={project.similarProjects} />
+      <SimilarProjects slugs={project.similarProjects} />
       <ProjectLegal project={project} />
       <MobileCta />
       <EnquiryPopup project={project} />

@@ -4,7 +4,7 @@ import Image from "next/image";
 import { useState } from "react";
 import { SectionHeading } from "@/projects/templates/landing3/ui/SectionHeading";
 import { ImageLightbox } from "@/projects/templates/landing3/ui/ImageLightbox";
-import type { ProjectData } from "@/projects/templates/landing3/types";
+import type { ProjectData } from "@/projects/data/types";
 
 const ALL = "All";
 

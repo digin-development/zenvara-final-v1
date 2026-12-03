@@ -50,4 +50,300 @@ Use them like normal Tailwind colours: `bg-sky`, `text-navy`.
 5. Set `NEXT_PUBLIC_SITE_URL` (see `.env.example`).
 6. Add Privacy Policy and Terms pages, since the site collects phone numbers.
 
-New Changes
+<!-- =================================================================================== -->
+```
+  {
+    slug: "",
+    name: "",
+    tagline: "",
+    propertyType: "",
+    status: "",
+    possession: "",
+    developer: {
+      name: "",
+      description: "",
+    },
+    location: {
+      locality: "",
+      city: "",
+      state: "",
+      address: "",
+      mapEmbedUrl: "",
+    },
+    rera: {
+      number: "",
+      url: "",
+    },
+    heroImage: {
+      src: "",
+      alt: "",
+      width: 2200,
+      height: 1467,
+    },
+    logo: {
+      src: "",
+      alt: "",
+      width: 220,
+      height: 64,
+    },
+    description: ["", ""],
+    highlights: [
+      {
+        title: "",
+        description: "",
+      },
+      {
+        title: "",
+        description: "",
+      },
+      {
+        title: "",
+        description: "",
+      },
+      {
+        title: "",
+        description: "",
+      },
+    ],
+    specifications: [
+      {
+        label: "",
+        value: "",
+      },
+      {
+        label: "",
+        value: "",
+      },
+      {
+        label: "",
+        value: "",
+      },
+    ],
+    overviewImage: {
+      src: "",
+      alt: "",
+      width: 1400,
+      height: 933,
+    },
+    gallery: [
+      {
+        category: "",
+        src: "",
+        alt: "",
+        width: 1500,
+        height: 1000,
+      },
+      {
+        category: "",
+        src: "",
+        alt: "",
+        width: 1500,
+        height: 1000,
+      },
+      {
+        category: "",
+        src: "",
+        alt: "",
+        width: 1500,
+        height: 1000,
+      },
+      {
+        category: "",
+        src: "",
+        alt: "",
+        width: 1500,
+        height: 1000,
+      },
+      {
+        category: "",
+        src: "",
+        alt: "",
+        width: 1500,
+        height: 1000,
+      },
+      {
+        category: "",
+        src: "",
+        alt: "",
+        width: 1500,
+        height: 1000,
+      },
+    ],
+    videos: [
+      {
+        type: "youtube",
+        src: "",
+        title: "",
+        poster: {
+          src: "",
+          alt: "",
+          width: 1200,
+          height: 675,
+        },
+        uploadDate: "",
+      },
+      {
+        type: "youtube",
+        src: "",
+        title: "",
+        poster: {
+          src: "",
+          alt: "",
+          width: 1200,
+          height: 675,
+        },
+      },
+    ],
+    configurations: [
+      {
+        name: "",
+        carpetArea: "",
+        price: "",
+      },
+      {
+        name: "",
+        carpetArea: "",
+        price: "",
+      },
+      {
+        name: "",
+        carpetArea: "",
+        price: "",
+      },
+    ],
+    pricingDisclaimer: "",
+    amenities: [
+      {
+        name: "",
+        description: "",
+        icon: "pool",
+        isFeatured: true,
+        image: {
+          src: "",
+          alt: "",
+          width: 1200,
+          height: 800,
+        },
+      },
+      {
+        name: "",
+        description: "",
+        icon: "garden",
+        isFeatured: true,
+        image: {
+          src: "",
+          alt: "",
+          width: 1200,
+          height: 800,
+        },
+      },
+      {
+        name: "",
+        description: "",
+        icon: "",
+        isFeatured: false,
+      },
+      {
+        name: "",
+        description: "",
+        icon: "",
+        isFeatured: false,
+      },
+      {
+        name: "",
+        description: "",
+        icon: "",
+        isFeatured: false,
+      },
+      {
+        name: "",
+        description: "",
+        icon: "",
+        isFeatured: false,
+      },
+    ],
+    nearby: [
+      {
+        name: "",
+        category: "",
+      },
+      {
+        name: "",
+        category: "",
+      },
+      {
+        name: "",
+        category: "",
+      },
+    ],
+    contact: {
+      phone: "+9100000 00000",
+      email: "info@zenvara.in",
+      whatsapp: "+9100000 00000",
+    },
+    faqs: [
+      {
+        question: "",
+        answer: "",
+      },
+      {
+        question: "",
+        answer: "",
+      },
+      {
+        question: "",
+        answer: "",
+      },
+      {
+        question: "",
+        answer: "",
+      },
+      {
+        question: "",
+        answer: "",
+      },
+    ],
+    seo: {
+      title: "",
+      description: "",
+      socialImage: "",
+    },
+    legalDisclaimer: "",
+    projectArea: "",
+    possessionYear: "",
+    stats: [
+      {
+        value: "",
+        label: "",
+      },
+      {
+        value: "",
+        label: "",
+      },
+      {
+        value: "",
+        label: "",
+      },
+      {
+        value: "",
+        label: "",
+      },
+      {
+        value: "",
+        label: "",
+      },
+      {
+        value: "",
+        label: "",
+      },
+    ],
+    trustBadges: [
+      "",
+      "",
+      "",
+      "",
+    ],
+    similarProjects: [],
+  },
+
+```

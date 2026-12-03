@@ -1,5 +1,5 @@
 import { SectionHeading } from "@/projects/templates/landing3/ui/SectionHeading";
-import type { ProjectData } from "@/projects/templates/landing3/types";
+import type { ProjectData } from "@/projects/data/types";
 
 /** Native <details>: keyboard accessible, works without JavaScript. */
 export function FaqSection({ project }: { project: ProjectData }) {

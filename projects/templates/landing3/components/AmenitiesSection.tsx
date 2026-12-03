@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { SectionHeading } from "@/projects/templates/landing3/ui/SectionHeading";
 import { AmenityIcon } from "@/projects/templates/landing3/ui/AmenityIcon";
-import type { Amenity, ProjectData } from "@/projects/templates/landing3/types";
+import type { Amenity, ProjectData } from "@/projects/data/types";
 
 type FeaturedAmenity = Amenity & { image: NonNullable<Amenity["image"]> };
 

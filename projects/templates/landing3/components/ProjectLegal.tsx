@@ -1,5 +1,5 @@
 import Image from "next/image";
-import type { ProjectData } from "@/projects/templates/landing3/types";
+import type { ProjectData } from "@/projects/data/types";
 
 // The landing page footer carried the project logo, RERA number and the legal disclaimer.
 // The website footer is generic, so this strip keeps them on every project page.

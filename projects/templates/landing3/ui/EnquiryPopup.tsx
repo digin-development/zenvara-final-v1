@@ -3,7 +3,7 @@
 import { useEffect, useRef } from "react";
 import { FiX } from "react-icons/fi";
 import { useEnquiryPopup } from "@/components/project/EnquiryPopupContext";
-import type { ProjectData } from "@/projects/templates/landing3/types";
+import type { ProjectData } from "@/projects/data/types";
 import { EnquiryForm } from "./EnquiryForm";
 
 const AUTO_OPEN_MS = 5000; // popup opens by itself after 5 seconds
