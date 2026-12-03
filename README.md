@@ -49,3 +49,5 @@ Use them like normal Tailwind colours: `bg-sky`, `text-navy`.
 4. Review the area prices in `lib/data.ts` every few months. They are indicative asking prices.
 5. Set `NEXT_PUBLIC_SITE_URL` (see `.env.example`).
 6. Add Privacy Policy and Terms pages, since the site collects phone numbers.
+
+New Changes
